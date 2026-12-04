@@ -117,7 +117,7 @@ git clone https://github.com/Ankit1822/elora.git
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd eloro
+cd elora
 ```
 
 ### 3. Install Dependencies
