@@ -4,7 +4,7 @@
 A modern luxury perfume e-commerce website crafted with elegance, minimalism, and a premium digital shopping experience.
 
 <p align="center">
-  <a href="https://eloro-parfums.vercel.app/">
+  <a href="https://elora-parfumss.vercel.app/">
     <strong>Explore Live Website ↗</strong>
   </a>
   &nbsp; | &nbsp;
@@ -25,7 +25,7 @@ From exploring fragrance collections to managing a wishlist and completing a dem
 
 ## Live Preview
 
-**Website:** https://eloro-parfums.vercel.app/
+**Website:** https://elora-parfumss.vercel.app/
 
 **GitHub:** https://github.com/Ankit1822/eloro
 
