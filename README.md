@@ -166,7 +166,7 @@ The project is deployed on **Vercel**.
 | Tagline | Luxury Beyond Fragrance. |
 | Category | Perfume E-Commerce |
 | Frontend | React + Vite |
-| Repository | Ankit1822/eloro |
+| Repository | Ankit1822/elora |
 | Hosting | Vercel |
 
 ---
