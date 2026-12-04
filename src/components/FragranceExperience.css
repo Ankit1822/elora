@@ -1,0 +1,192 @@
+
+.fragrance-section {
+  width: 100%;
+  max-width: 1500px;
+  margin: auto;
+  padding: 110px 7%;
+  background: var(--bg-primary);
+}
+
+/* Heading */
+
+.fragrance-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 60px;
+}
+
+.fragrance-eyebrow {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: var(--accent);
+}
+
+.fragrance-title {
+  margin-top: 20px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(40px, 5vw, 58px);
+  font-weight: 400;
+  color: var(--text-primary);
+}
+
+.fragrance-title span {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.fragrance-intro {
+  max-width: 500px;
+  margin: 20px auto 0;
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--text-secondary);
+}
+
+/* Cards */
+
+.fragrance-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.fragrance-card {
+  min-width: 0;
+}
+
+.fragrance-image-wrapper {
+  position: relative;
+  height: 390px;
+  overflow: hidden;
+  background: var(--bg-secondary);
+}
+
+.fragrance-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.8s ease;
+}
+
+.fragrance-card:hover .fragrance-image {
+  transform: scale(1.07);
+}
+
+.fragrance-number {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  color: white;
+}
+
+/* Card Content */
+
+.fragrance-card-content {
+  padding: 25px 4px 10px;
+}
+
+.fragrance-subtitle {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+
+.fragrance-card-content h3 {
+  margin-top: 12px;
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  color: var(--text-primary);
+}
+
+.fragrance-card-content p {
+  margin-top: 14px;
+  max-width: 340px;
+  font-size: 12px;
+  line-height: 1.9;
+  color: var(--text-secondary);
+}
+
+.fragrance-notes {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+}
+
+/* Footer */
+
+.fragrance-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 65px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .fragrance-section {
+    padding: 85px 5%;
+  }
+
+  .fragrance-image-wrapper {
+    height: 310px;
+  }
+
+  .fragrance-card-content h3 {
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 768px) {
+  .fragrance-section {
+    padding: 75px 6%;
+  }
+
+  .fragrance-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px 18px;
+  }
+
+  .fragrance-image-wrapper {
+    height: 340px;
+  }
+
+  .fragrance-heading {
+    margin-bottom: 45px;
+  }
+}
+
+@media (max-width: 480px) {
+  .fragrance-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .fragrance-image-wrapper {
+    height: 380px;
+  }
+
+  .fragrance-card-content h3 {
+    font-size: 27px;
+  }
+
+  .fragrance-footer {
+    gap: 15px;
+    font-size: 8px;
+    line-height: 1.7;
+  }
+}

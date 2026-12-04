@@ -1,0 +1,311 @@
+
+.about-page {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  overflow: hidden;
+}
+
+/* Hero */
+
+.about-hero {
+  min-height: 590px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 90px 10%;
+  isolation: isolate;
+}
+
+.about-hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(15, 13, 11, 0.78),
+      rgba(15, 13, 11, 0.2)
+    ),
+    url("https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=2000&q=85")
+    center 48% / cover no-repeat;
+}
+
+.about-hero-content {
+  max-width: 650px;
+  color: #fff;
+}
+
+.about-hero-content > span,
+.about-intro-heading > span,
+.about-philosophy-heading > span,
+.about-closing-content > span {
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.about-hero-content h1 {
+  margin: 25px 0 20px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(55px, 8vw, 92px);
+  line-height: 1.08;
+  font-weight: 400;
+}
+
+.about-hero-content h1 em,
+.about-intro-heading h2 em,
+.about-closing-content h2 em {
+  font-weight: 400;
+}
+
+.about-hero-content p {
+  max-width: 420px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.about-hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 32px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 1.8px;
+}
+
+.about-hero-link span {
+  font-size: 16px;
+}
+
+/* Introduction */
+
+.about-intro {
+  max-width: 1200px;
+  margin: auto;
+  padding: 120px 8%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.about-intro-heading h2 {
+  margin-top: 22px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.2;
+  font-weight: 400;
+}
+
+.about-intro-text p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 22px;
+}
+
+/* Editorial Image */
+
+.about-image-section {
+  padding: 0 8%;
+}
+
+.about-editorial-image {
+  min-height: 480px;
+  background:
+    url("https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1800&q=85")
+    center 52% / cover no-repeat;
+}
+
+.about-image-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+/* Philosophy */
+
+.about-philosophy {
+  padding: 120px 8%;
+}
+
+.about-philosophy-heading {
+  max-width: 600px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.about-philosophy-heading h2 {
+  margin: 18px 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(38px, 5vw, 55px);
+  font-weight: 400;
+}
+
+.about-philosophy-heading p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.about-values-grid {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.about-value-card {
+  padding: 38px 30px;
+  min-height: 230px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  transition: border-color 0.3s ease;
+}
+
+.about-value-card:hover {
+  border-color: var(--accent);
+}
+
+.about-value-card > span {
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.about-value-card h3 {
+  margin: 25px 0 14px;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.about-value-card p {
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Closing Banner */
+
+.about-closing {
+  min-height: 490px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 70px 20px;
+  text-align: center;
+  isolation: isolate;
+}
+
+.about-closing-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(
+      rgba(15, 13, 11, 0.66),
+      rgba(15, 13, 11, 0.66)
+    ),
+    url("https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1800&q=85")
+    center / cover no-repeat;
+}
+
+.about-closing-content {
+  color: #fff;
+}
+
+.about-closing-content h2 {
+  margin: 25px 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(40px, 6vw, 68px);
+  line-height: 1.2;
+  font-weight: 400;
+}
+
+.about-closing-content a {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 18px;
+  padding: 16px 22px;
+  border: 1px solid var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: all 0.3s ease;
+}
+
+.about-closing-content a:hover {
+  background: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    min-height: 520px;
+    padding: 70px 7%;
+  }
+
+  .about-intro {
+    padding: 80px 7%;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .about-image-section {
+    padding: 0 5%;
+  }
+
+  .about-editorial-image {
+    min-height: 350px;
+  }
+
+  .about-philosophy {
+    padding: 85px 7%;
+  }
+
+  .about-values-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .about-value-card {
+    min-height: auto;
+  }
+
+  .about-closing {
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero {
+    min-height: 470px;
+  }
+
+  .about-hero-content h1 {
+    font-size: 53px;
+  }
+
+  .about-image-caption {
+    font-size: 8px;
+  }
+
+  .about-editorial-image {
+    min-height: 270px;
+  }
+}

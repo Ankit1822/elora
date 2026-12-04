@@ -1,0 +1,118 @@
+
+.newsletter-section {
+  width: 100%;
+  padding: 100px 6%;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.newsletter-content {
+  max-width: 650px;
+  margin: auto;
+  text-align: center;
+}
+
+.newsletter-eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.newsletter-title {
+  margin-top: 20px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(40px, 5vw, 57px);
+  font-weight: 400;
+  color: var(--text-primary);
+}
+
+.newsletter-title span {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.newsletter-description {
+  max-width: 480px;
+  margin: 20px auto 35px;
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--text-secondary);
+}
+
+.newsletter-form {
+  display: flex;
+  width: 100%;
+  max-width: 530px;
+  margin: auto;
+  border-bottom: 1px solid var(--accent);
+}
+
+.newsletter-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 17px 10px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.newsletter-form input::placeholder {
+  color: var(--text-secondary);
+}
+
+.newsletter-form button {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 0 12px;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+  transition: color 0.3s;
+}
+
+.newsletter-form button:hover {
+  color: var(--accent);
+}
+
+.newsletter-success {
+  padding: 18px;
+  color: var(--accent);
+  font-size: 13px;
+}
+
+.newsletter-note {
+  display: block;
+  margin-top: 20px;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 480px) {
+  .newsletter-section {
+    padding: 75px 6%;
+  }
+
+  .newsletter-form input {
+    font-size: 11px;
+  }
+
+  .newsletter-form button {
+    gap: 7px;
+    font-size: 9px;
+  }
+
+  .newsletter-note {
+    font-size: 7px;
+    line-height: 1.8;
+  }
+}
