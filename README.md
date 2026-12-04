@@ -111,7 +111,7 @@ Follow these steps to run ÉLORA locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Ankit1822/eloro.git
+git clone https://github.com/Ankit1822/elora.git
 ```
 
 ### 2. Navigate to the Project Folder
