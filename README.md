@@ -4,7 +4,7 @@
 A modern luxury perfume e-commerce website crafted with elegance, minimalism, and a premium digital shopping experience.
 
 <p align="center">
-  <a href="https://elora-parfum.vercel.app">
+  <a href="https://elora-parfums.vercel.app">
     <strong>Explore Live Website ↗</strong>
   </a>
   &nbsp; | &nbsp;
