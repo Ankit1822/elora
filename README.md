@@ -154,7 +154,7 @@ npm run build
 
 The project is deployed on **Vercel**.
 
-**Live URL:** https://elora-parfum.vercel.app
+**Live URL:** https://elora-parfumss.vercel.app/
 
 ---
 
