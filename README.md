@@ -27,7 +27,7 @@ From exploring fragrance collections to managing a wishlist and completing a dem
 
 **Website:** https://elora-parfumss.vercel.app/
 
-**GitHub:** https://github.com/Ankit1822/eloro
+**GitHub:** https://github.com/Ankit1822/elora
 
 ## Features
 
